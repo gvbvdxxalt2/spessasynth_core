@@ -52,7 +52,9 @@ $RECYCLE.BIN/
 *.lnk
 
 # Other
-dist/
+# Don't ignore dist because its needed for me to load in webpack
+# I perfer git repos for it
+# dist/
 /node_modules/
 site/
 .cache
