@@ -17,7 +17,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 16.x }
+        with: { node-version: 24.x }
       - run: |
           npm install
           npm run build
@@ -25,7 +25,6 @@ jobs:
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          git checkout -B master
           git add .
           git commit -m "${{ github.sha }} [Dev Deploy]" || echo "No changes to commit"
           git push origin master
